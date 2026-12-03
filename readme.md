@@ -1,6 +1,6 @@
 # Example 1.0.2
 
-Example feature for Datenstrom Yellow. Developed by Anna Svensson.
+Example feature for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
@@ -38,5 +38,3 @@ Formatting text with a custom shortcut:
 ## Acknowledgements
 
 This extension includes contributions by Giovanni Salmeri, Mark Seuffert, Steffen Schultz. Thank you for the good work.
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
