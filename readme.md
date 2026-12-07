@@ -1,6 +1,6 @@
 # Example 1.0.2
 
-Example feature for Yellow. Developed by Anna Svensson.
+Example feature. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
