@@ -10,7 +10,7 @@ Example feature. Extension for Yellow. Developed by Anna Svensson.
 
 ## How to format text with a custom shortcut
 
-Create an `[example]` shortcut with an optional text. Shortcuts extend Markdown with additional features for web pages. This shortcut handles the `onParseContentElement()` event, checks the arguments and returns HTML output. There are various events that inform extensions when a request from the web browser is received, a command is executed or information is updated. You can use this as a starting point for your own extensions. For sophisticated extensions there's an [API for developers and designers](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
+Create an `[example]` shortcut with an optional text. This shortcut handles the `onParseContentElement()` event, checks arguments and returns HTML output. There are various events that inform extensions when a request from the web browser is received, a command is executed or information is updated. You can use this extension as a starting point for your own extensions. For sophisticated extensions there's an [API for developers and designers](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
 
 ## Examples
 
